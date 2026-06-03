@@ -1,0 +1,7 @@
+credentials.json
+token.json
+alerted.json
+*.log
+.env
+venv/
+__pycache__/
